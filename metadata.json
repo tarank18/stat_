@@ -1,0 +1,6 @@
+{
+  "name": "PAPERBLOOM",
+  "description": "Make ordinary days a little more colourful. A dreamy Korean-inspired pastel stationery showcase and WhatsApp catalogue.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

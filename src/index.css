@@ -1,0 +1,66 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Playfair Display", Georgia, serif;
+  --font-sans: "DM Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+
+  --color-lavender: #DCD2F4;
+  --color-soft-lavender: #EAE4F7;
+  --color-pastel-teal: #BDE5DF;
+  --color-light-mint: #DDF1EC;
+  --color-deep-lavender: #51466D;
+  --color-charcoal: #383344;
+  --color-soft-pink: #F5D9E7;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    color: #383344;
+    background-color: #ffffff;
+    scroll-behavior: smooth;
+  }
+
+  h1,
+  h2,
+  h3,
+  .font-display {
+    font-family: var(--font-display);
+  }
+}
+
+/* Subtle paper grain overlay for pastel stationery surfaces */
+.paper-texture {
+  background-image: radial-gradient(rgba(81, 70, 109, 0.045) 0.75px, transparent 0.75px);
+  background-size: 18px 18px;
+}
+
+/* Gentle compositor-only float for decorative stationery notes */
+@keyframes soft-float {
+  0%,
+  100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-6px);
+  }
+}
+
+.animate-soft-float {
+  animation: soft-float 5.5s ease-in-out infinite;
+}
+
+.animate-soft-float-delayed {
+  animation: soft-float 6.4s ease-in-out 1.2s infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .animate-soft-float,
+  .animate-soft-float-delayed {
+    animation: none;
+  }
+}
